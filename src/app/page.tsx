@@ -1,8 +1,8 @@
 'use client';
 import { useState } from "react";
 export default function Home(){
-const [text,setText] = useState('');
-const [tasks,setTasks] = useState([]);
+const [text,setText] = useState<string>('');
+const [tasks,setTasks] = useState<string[]>([]);
 const addTask = () =>{
   if(text.trim() !== ''){
     setTasks([...tasks,text])
